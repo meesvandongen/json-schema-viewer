@@ -18,7 +18,7 @@ export default defineConfig({
     dts: true,
     // Inline the `@stoplight/types` aliases used in the public types; it is
     // only a devDependency, so consumers would not have it installed.
-    deps: { onlyBundle: ["@stoplight/types"] },
+    deps: { onlyBundle: ["@stoplight/types", "utility-types"] },
     publint: true,
     css: { fileName: "style.css" },
   },
